@@ -14,11 +14,12 @@ At UT Austin, I hope to feed that curiosity by joining entrepreneurial and techn
 
 | | What it is | Stack |
 |---|---|---|
+| **[Biotrix](https://github.com/samkitb/sensorbio-hackathon)** | Continuous wearer-identity verification for Sensor Bio's wristband. Matches each heartbeat's PPG signature to the enrolled wearer, flags band swaps in real time, and signs every verdict into a hash-linked Ed25519 audit chain. **2nd place, Hack the Waveform (SHP × Sensor Bio).** | Python · FastAPI · Next.js · TypeScript · Swift |
 | **[Probability Cup](https://github.com/samkitb/probability-cup)** | Forecasting engine for the Jump Trading Probability Cup. Prices ~15 markets per match from live odds and reverse-engineered the scoring rule (R² = 0.995). Top 11% of ~4,000 forecasters. | Python · NumPy · SciPy |
 | **[Binary Options Market Maker](https://github.com/samkitb/binary-options-market-maker)** | Exact closed-form pricer, parameter estimator and quoting strategy for binary options on correlated underlyings, with its own exchange simulator. Built for Akuna's 2026 Quant Challenge. | Python |
 | **[Implied Volatility Surface Modeler](https://github.com/samkitb/ImpliedVolatilitySurfaceModeler)** | Pulls live options data, inverts Black-Scholes, and trains an arbitrage-constrained neural net to model the 3D vol surface in real time. [Live](https://volatility-surface-calibrator.onrender.com/) | Python · PyTorch · Plotly Dash |
 | **[Options Market-Maker Simulator](https://github.com/samkitb/MarketMaker)** | Simulates quoting, informed vs. uninformed flow, delta hedging, and P&L attribution, to show where a liquidity provider's money actually comes from. | Python · NumPy |
-| **[Research Connect AI](https://github.com/samkitb/ResearchConnectAI)** | Helps students find professors for research: GPT search, OpenAlex publication data, and AI-drafted outreach emails. | React · TypeScript · Flask · OpenAI API |
+| **[Research Connect AI](https://github.com/samkitb/ResearchConnectAI)** | Helps students find professors for research: GPT search, OpenAlex publication data, and AI-drafted outreach emails. [Live](https://researchconnectai.org/) | React · TypeScript · Flask · OpenAI API |
 
 ---
 
